@@ -18,8 +18,7 @@ PersonalAgents/
 ├─ ZoeGeneralAgent/
 │  ├─ server.py
 │  ├─ client_discord.py
-│  ├─ skills/
-│  └─ tmp/
+│  └─ skills/
 ├─ requirements.txt
 └─ .env
 ```
